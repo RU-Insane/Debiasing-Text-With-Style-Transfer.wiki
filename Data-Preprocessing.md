@@ -1,4 +1,4 @@
-# Data Preprocessing
+## Steps to load and preprocess raw data
 
 1. Transform raw data (one-word) to HuggingFace DatasetDict Object (source-target pairs)
 2. Remove duplicates, if any
